@@ -1,0 +1,17 @@
+{
+  "devices": [
+    {
+      "serial": "",
+      "local_port": 2222,
+      "device_port": 22,
+      "user": "mobile"
+    }
+  ],
+  "mount": {
+    "drives": ["P"],
+    "sshfs_variant": "kr"
+  },
+  "key": "keys\\id_ed25519",
+  "sudo_password": "",
+  "explorer_on_start": true
+}
